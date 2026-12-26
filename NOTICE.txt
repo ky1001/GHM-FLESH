@@ -1,4 +1,4 @@
-GHM FLESH 2.0.0 | Windows x64 modules
+GHM FLESH 2.3.0 | Windows x64 modules
 Copyright (c) 2026 GalaxyHighMarshal. All rights reserved for original GHM work.
 
 You may install and use the distributed binaries with GHM FLESH in Garry's Mod.
